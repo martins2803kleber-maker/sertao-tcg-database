@@ -1,7 +1,7 @@
 {
   "source": "ProjectIgnis/BabelCDB",
-  "upstream": "7395fe7d69d548331dedeb6e09b2213f9b82a4a8",
-  "cardCount": 21029,
+  "upstream": "59c0a67a6b774af3bd43e506d31ab6946c01124e",
+  "cardCount": 21041,
   "databases": [
     "cards.cdb",
     "cards-unofficial.cdb",
