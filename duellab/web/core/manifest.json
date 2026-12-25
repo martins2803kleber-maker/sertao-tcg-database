@@ -1,7 +1,7 @@
 {
   "source": "ProjectIgnis/BabelCDB",
-  "upstream": "3682b0c3b5278a5097b85776b0afa3ae27cc1234",
-  "cardCount": 21073,
+  "upstream": "be403146f508e901c5bca3f51a0c3821e94dcbe5",
+  "cardCount": 21083,
   "databases": [
     "cards.cdb",
     "cards-unofficial.cdb",
@@ -14,9 +14,9 @@
     "prerelease-paso.cdb",
     "prerelease-rc05.cdb",
     "prerelease-rv02.cdb",
-    "prerelease-yac1.cdb",
     "release-betb.cdb",
-    "release-dbgv.cdb"
+    "release-dbgv.cdb",
+    "release-yac1.cdb"
   ],
   "bridgeSchema": "CardRecordInput-v1"
 }
