@@ -1,12 +1,11 @@
 {
   "source": "ProjectIgnis/BabelCDB",
-  "upstream": "7a4a461820309132324b8f5809394304fb27ab4e",
-  "cardCount": 21100,
+  "upstream": "82094fd15a856ccd0af8f02a3907abc5d0ac9b2d",
+  "cardCount": 21101,
   "databases": [
     "cards.cdb",
     "cards-unofficial.cdb",
     "prerelease-27pp.cdb",
-    "prerelease-betb-en.cdb",
     "prerelease-imph-en.cdb",
     "prerelease-imph.cdb",
     "prerelease-mvb1.cdb",
@@ -14,7 +13,7 @@
     "prerelease-paso.cdb",
     "prerelease-rc05.cdb",
     "prerelease-rv02.cdb",
-    "release-betb.cdb",
+    "release-cori-betb-en.cdb",
     "release-dbgv.cdb",
     "release-yac1.cdb"
   ],
